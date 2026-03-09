@@ -1,0 +1,775 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Astrologer on Demand Academy — Enroll 2026</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --white:      #ffffff;
+  --off:        #f4f6ff;
+  --navy:       #0d1b3e;
+  --navy2:      #1a2f5e;
+  --navy3:      #24407a;
+  --pink:       #9c1040;
+  --pink2:      #b8184f;
+  --pink-pale:  #fce4ed;
+  --yellow:     #b07800;
+  --yellow-bg:  #fff7d6;
+  --yellow-pale:#fffbe8;
+  --border:     #b8c0e0;
+  --text:       #0d1b3e;
+  --body:       #0d1b3e;
+  --sub:        #1a2f5e;
+}
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{background:var(--white);color:var(--text);font-family:'DM Sans',sans-serif;font-weight:400;overflow-x:hidden;font-size:16px;line-height:1.6;}
+
+/* ── URGENCY BAR ── */
+.urgency{background:var(--navy);color:#ffffff;text-align:center;padding:13px 24px;font-size:13px;font-weight:500;letter-spacing:.3px;}
+.urgency strong{color:#f5d060;}
+
+/* ── HERO ── */
+.hero{background:var(--white);text-align:center;padding:72px 24px 60px;border-bottom:2px solid var(--border);}
+.hero-eye{font-size:11px;font-weight:600;letter-spacing:3px;text-transform:uppercase;color:var(--pink);margin-bottom:18px;}
+.hero-title{font-family:'Playfair Display',serif;font-size:clamp(38px,6vw,68px);font-weight:700;line-height:1.05;color:var(--navy);margin-bottom:14px;}
+.hero-title em{font-style:italic;color:var(--pink);}
+.hero-sub{font-family:'Cormorant Garamond',serif;font-size:clamp(19px,2.5vw,24px);color:var(--body);margin-bottom:32px;max-width:620px;margin-left:auto;margin-right:auto;font-weight:600;}
+.hero-pills{display:flex;flex-wrap:wrap;gap:9px;justify-content:center;margin-bottom:28px;}
+.pill{background:var(--off);border:1.5px solid var(--border);border-radius:100px;padding:7px 18px;font-size:13px;font-weight:500;color:var(--body);}
+.pill.gold{background:var(--yellow-pale);border-color:var(--yellow);color:var(--yellow);}
+.hero-dates{font-size:12px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:var(--navy);}
+
+/* ── WRAP & SECTIONS ── */
+.wrap{max-width:980px;margin:0 auto;padding:0 24px;}
+.sec{padding:68px 24px;}
+.sec-label{font-size:11px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--pink);margin-bottom:12px;}
+.sec-title{font-family:'Playfair Display',serif;font-size:clamp(28px,4vw,42px);font-weight:700;color:var(--navy);line-height:1.1;margin-bottom:18px;}
+.sec-title em{font-style:italic;color:var(--pink);}
+.sec-body{font-size:17px;line-height:1.75;color:var(--body);max-width:680px;font-weight:400;}
+hr.div{border:none;border-top:2px solid var(--border);margin:0;}
+
+/* ── TRANSFORMATION BOX ── */
+.ta-box{background:var(--navy);border-radius:20px;padding:40px 44px;margin-top:40px;}
+.ta-eye{font-size:11px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:#f5d060;margin-bottom:14px;}
+.ta-title{font-family:'Playfair Display',serif;font-size:clamp(22px,3vw,30px);font-weight:700;color:#ffffff;margin-bottom:18px;line-height:1.2;}
+.ta-body{font-family:'Cormorant Garamond',serif;font-size:19px;line-height:1.85;color:#ffffff;font-weight:600;max-width:660px;}
+.ta-tags{display:flex;flex-wrap:wrap;gap:9px;margin-top:22px;}
+.ta-tag{background:rgba(255,255,255,.15);border:2px solid rgba(255,255,255,.6);border-radius:100px;padding:6px 16px;font-size:12px;font-weight:600;color:#ffffff;}
+
+/* ── BEFORE / AFTER ── */
+.ba-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:40px;}
+@media(max-width:620px){.ba-grid{grid-template-columns:1fr;}}
+.ba-card{border-radius:16px;padding:30px;}
+.ba-card.before{background:var(--off);border:2px solid var(--border);}
+.ba-card.after{background:var(--navy);border:2px solid var(--navy2);}
+.ba-label{font-size:10px;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;margin-bottom:20px;}
+.ba-card.before .ba-label{color:var(--pink);}
+.ba-card.after .ba-label{color:#f5d060;}
+.ba-item{display:flex;gap:10px;align-items:flex-start;margin-bottom:13px;font-size:14px;line-height:1.55;font-weight:400;}
+.ba-card.before .ba-item{color:var(--body);}
+.ba-card.after .ba-item{color:#ffffff;}
+.ba-ic{flex-shrink:0;margin-top:1px;font-weight:700;}
+.ba-card.before .ba-ic{color:var(--sub);}
+.ba-card.after .ba-ic{color:#f5d060;}
+
+/* ── INCLUDES ── */
+.inc-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px;margin-top:36px;}
+.inc{background:var(--white);border:2px solid var(--border);border-radius:14px;padding:22px 20px;transition:border-color .2s,box-shadow .2s;}
+.inc:hover{border-color:var(--pink);box-shadow:0 4px 16px rgba(160,30,69,.1);}
+.inc-ico{font-size:24px;margin-bottom:10px;}
+.inc-t{font-size:14px;font-weight:600;color:var(--navy);margin-bottom:5px;}
+.inc-d{font-size:13px;color:var(--body);line-height:1.55;}
+
+/* ── MODULES ── */
+.mod-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(185px,1fr));gap:10px;margin-top:36px;}
+.mod{border-radius:12px;padding:16px 18px;border:2px solid var(--border);background:var(--white);}
+.mod-n{font-size:10px;font-weight:600;letter-spacing:1.5px;color:var(--navy2);text-transform:uppercase;margin-bottom:5px;}
+.mod-name{font-size:13px;font-weight:600;color:var(--navy);line-height:1.4;margin-bottom:7px;}
+.mod-d{font-size:11px;font-weight:500;color:var(--body);}
+.mod-tk{font-size:9px;font-weight:700;letter-spacing:1px;text-transform:uppercase;margin-top:8px;padding:3px 9px;border-radius:100px;display:inline-block;}
+.mod-tk.t1{background:var(--pink-pale);color:var(--pink);}
+.mod-tk.t2{background:var(--yellow-pale);color:var(--yellow);}
+
+/* ── TRACKS ── */
+.tracks-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:36px;}
+@media(max-width:640px){.tracks-grid{grid-template-columns:1fr;}}
+.trk{border-radius:16px;padding:30px;border:2px solid var(--border);background:var(--white);}
+.trk.feat{border-color:var(--navy);box-shadow:0 6px 28px rgba(14,26,64,.12);}
+.trk-pill{display:inline-block;border-radius:100px;padding:4px 14px;font-size:10px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;margin-bottom:14px;}
+.trk-pill.t1{background:var(--pink-pale);color:var(--pink);}
+.trk-pill.t2{background:var(--navy);color:#f5d060;}
+.trk-name{font-family:'Playfair Display',serif;font-size:21px;font-weight:700;color:var(--navy);margin-bottom:4px;}
+.trk-sub{font-size:13px;font-weight:500;color:var(--body);margin-bottom:18px;}
+.trk-stats{display:flex;gap:12px;margin-bottom:20px;flex-wrap:wrap;}
+.ts{background:var(--off);border-radius:10px;padding:8px 14px;text-align:center;border:1.5px solid var(--border);}
+.ts-n{font-family:'Playfair Display',serif;font-size:22px;font-weight:700;color:var(--navy);}
+.ts-l{font-size:10px;font-weight:600;letter-spacing:.8px;color:var(--navy2);text-transform:uppercase;}
+.trk-item{display:flex;gap:9px;font-size:13.5px;color:var(--body);margin-bottom:9px;line-height:1.5;font-weight:400;}
+.trk-dot{color:var(--pink);flex-shrink:0;font-weight:700;}
+.trk-dot.g{color:var(--yellow);}
+.trk-date{font-size:12px;font-weight:600;background:var(--off);border:1.5px solid var(--border);border-radius:9px;padding:8px 13px;color:var(--body);margin-top:16px;}
+
+/* ── CALENDAR ── */
+.cal-wrap{background:var(--off);padding:68px 24px;border-top:2px solid var(--border);border-bottom:2px solid var(--border);}
+.cal-inner{max-width:980px;margin:0 auto;}
+.cal-legend{display:flex;flex-wrap:wrap;gap:8px 18px;margin-bottom:28px;}
+.lg{display:flex;align-items:center;gap:6px;font-size:11px;font-weight:500;color:var(--body);}
+.ld{width:10px;height:10px;border-radius:2px;flex-shrink:0;}
+.month-sec{margin-bottom:36px;}
+.month-hd{display:flex;align-items:center;gap:14px;margin-bottom:12px;}
+.month-name{font-family:'Playfair Display',serif;font-size:18px;font-weight:700;color:var(--navy);letter-spacing:2px;white-space:nowrap;}
+.month-sub{font-size:13px;font-weight:500;color:var(--pink);}
+.month-line{flex:1;height:2px;background:linear-gradient(to right,var(--border),transparent);}
+.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:3px;background:var(--border);border:2px solid var(--border);border-radius:12px;padding:3px;overflow:hidden;}
+.dh{text-align:center;padding:8px 2px;font-size:10px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--navy);background:var(--white);border-radius:4px;}
+.dc{min-height:74px;background:var(--white);border-radius:5px;padding:6px 5px;}
+.dc.empty{background:var(--off);opacity:.4;}
+.dc.eweek{background:#fff5f0;}
+.dn{font-family:'Cormorant Garamond',serif;font-size:13px;font-weight:700;color:var(--navy2);line-height:1;margin-bottom:3px;}
+.ev{border-radius:3px;padding:2px 4px;font-size:7.5px;font-family:'DM Sans',sans-serif;font-weight:600;line-height:1.4;margin-top:2px;word-break:break-word;}
+.ev-launch{background:#f5d060;color:var(--navy);}
+.ev-enroll{background:var(--navy);color:#ffffff;}
+.ev-live{background:var(--pink-pale);color:var(--pink);border-left:2px solid var(--pink);}
+.ev-1on1{background:var(--yellow-bg);color:var(--yellow);border:1.5px solid var(--yellow);font-size:7px;}
+.ev-end{background:var(--yellow-bg);color:var(--yellow);border:1.5px solid var(--yellow);}
+.m1{background:#dde3fa;color:#0e1a40;border-left:2px solid #0e1a40;}
+.m2{background:#d5f0e5;color:#145c38;border-left:2px solid #145c38;}
+.m3{background:#ede0fa;color:#5a1a80;border-left:2px solid #5a1a80;}
+.m4{background:#fbe8ef;color:#a01e45;border-left:2px solid #a01e45;}
+.m5{background:#d6ebfa;color:#0a4a80;border-left:2px solid #0a4a80;}
+.m6{background:#fae8d0;color:#8a4000;border-left:2px solid #8a4000;}
+.m7{background:#d5f0e0;color:#0a4a25;border-left:2px solid #0a4a25;}
+.m8{background:#f5dcea;color:#6a1a45;border-left:2px solid #6a1a45;}
+.m9{background:#faf5d0;color:#7a6000;border-left:2px solid #7a6000;}
+.m10{background:#d5eaf5;color:#0a3a5a;border-left:2px solid #0a3a5a;}
+.m11{background:#faebe0;color:#8a2800;border-left:2px solid #8a2800;}
+.ev-n{font-size:6.5px;font-weight:700;opacity:.6;margin-right:2px;}
+
+/* ── PRICING ── */
+.pricing-bg{padding:68px 24px;background:var(--white);}
+.pricing-inner{max-width:980px;margin:0 auto;}
+.pricing-hd{text-align:center;margin-bottom:48px;}
+.pricing-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;}
+@media(max-width:660px){.pricing-grid{grid-template-columns:1fr;}}
+.pc{background:var(--white);border:2px solid var(--border);border-radius:20px;overflow:hidden;}
+.pc.feat{border-color:var(--navy);box-shadow:0 8px 36px rgba(14,26,64,.13);}
+.pc-top{padding:28px 28px 22px;border-bottom:2px solid var(--border);}
+.pc-pill{display:inline-block;border-radius:100px;padding:4px 13px;font-size:10px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;margin-bottom:14px;}
+.pc-pill.t1{background:var(--pink-pale);color:var(--pink);}
+.pc-pill.t2{background:var(--navy);color:#f5d060;}
+.pc-name{font-family:'Playfair Display',serif;font-size:22px;font-weight:700;color:var(--navy);margin-bottom:4px;}
+.pc-sub{font-size:13px;font-weight:500;color:var(--body);margin-bottom:14px;}
+.pc-mods{font-size:12px;font-weight:600;color:var(--body);background:var(--off);border-radius:8px;padding:8px 12px;margin-bottom:16px;border:1px solid var(--border);}
+.pc-stats{display:flex;gap:12px;flex-wrap:wrap;}
+.pcs{background:var(--off);border-radius:9px;padding:8px 14px;text-align:center;border:1.5px solid var(--border);}
+.pcs-n{font-family:'Playfair Display',serif;font-size:21px;font-weight:700;color:var(--navy);}
+.pcs-l{font-size:9px;font-weight:700;letter-spacing:.8px;color:var(--navy2);text-transform:uppercase;}
+.pc-body{padding:24px 28px;}
+.tier-tabs{display:flex;gap:6px;margin-bottom:20px;}
+.ttab{flex:1;padding:8px 4px;border-radius:8px;cursor:pointer;font-size:11px;font-weight:600;text-align:center;border:2px solid var(--border);color:var(--body);background:var(--off);transition:all .15s;}
+.ttab.on{background:var(--navy);color:#ffffff;border-color:var(--navy);}
+.ttab.gld.on{background:#f5d060;color:var(--navy);border-color:var(--yellow);}
+.pd{margin-bottom:20px;}
+.pd-row{display:flex;align-items:baseline;gap:9px;margin-bottom:5px;}
+.pd-amt{font-family:'Playfair Display',serif;font-size:42px;font-weight:700;color:var(--navy);}
+.pd-lbl{font-size:13px;font-weight:500;color:var(--body);}
+.pd-plan{font-size:14px;font-weight:600;color:var(--pink);margin-bottom:4px;}
+.pd-note{font-size:12px;font-weight:500;color:var(--body);}
+.pc-cta{display:block;width:100%;padding:15px;border-radius:10px;font-size:15px;font-weight:600;text-align:center;cursor:pointer;border:none;transition:all .15s;text-decoration:none;margin-bottom:10px;}
+.pc-cta.pri{background:var(--navy);color:#ffffff;}
+.pc-cta.pri:hover{background:var(--navy2);}
+.pc-cta.pk{background:var(--pink);color:#ffffff;}
+.pc-cta.pk:hover{background:var(--pink2);}
+.pc-note{font-size:12px;font-weight:500;color:var(--body);text-align:center;margin-bottom:18px;}
+.pc-feats{padding-top:18px;border-top:2px solid var(--border);}
+.pf{display:flex;gap:9px;align-items:flex-start;margin-bottom:9px;font-size:13px;font-weight:400;color:var(--body);line-height:1.5;}
+.pf-dot{color:var(--pink);flex-shrink:0;font-size:12px;margin-top:1px;font-weight:700;}
+.pf-dot.g{color:var(--yellow);}
+.compare-note{margin-top:26px;background:var(--off);border:2px solid var(--border);border-radius:12px;padding:20px 26px;text-align:center;}
+.compare-note p{font-size:15px;font-weight:400;color:var(--body);line-height:1.7;}
+.cohort2-box{margin-top:18px;background:var(--yellow-pale);border:2px solid var(--yellow);border-radius:12px;padding:20px 26px;text-align:center;}
+.c2-label{font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--yellow);margin-bottom:7px;}
+.c2-text{font-size:14px;font-weight:400;color:var(--body);}
+.c2-text strong{color:var(--navy);font-weight:700;}
+
+/* ── FAQ ── */
+.faq-list{margin-top:32px;}
+.faq-item{border-bottom:2px solid var(--border);padding:20px 0;}
+.faq-q{font-size:15px;font-weight:600;color:var(--navy);margin-bottom:9px;}
+.faq-a{font-size:14px;font-weight:400;line-height:1.75;color:var(--body);}
+
+/* ── FOOTER ── */
+.footer{background:var(--navy);color:#ffffff;text-align:center;padding:52px 24px;font-size:13px;font-weight:400;}
+.footer-name{font-family:'Playfair Display',serif;font-style:italic;font-size:22px;color:#ffffff;margin-bottom:8px;font-weight:700;}
+.footer-stars{color:#f5d060;letter-spacing:8px;margin-bottom:14px;font-size:16px;}
+</style>
+</head>
+<body>
+
+<!-- URGENCY -->
+<div class="urgency">✦ &nbsp;Founding Member pricing closes <strong>April 6, 2026</strong> — Cohort 1 only. Price increases for Cohort 2. &nbsp;✦</div>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-eye">Soleil Rising ☀️ · Cohort 1 · April 2026</div>
+  <h1 class="hero-title">Astrologer on<br><em>Demand Academy</em></h1>
+  <p class="hero-sub">A structured, complete journey — from your first chart to a confident professional practice</p>
+  <div class="hero-pills">
+    <span class="pill">66 Pre-Recorded Lectures</span>
+    <span class="pill">22 Weekly Live Sessions · Sundays 9AM PST</span>
+    <span class="pill">Monthly Private 1:1 with Soleil</span>
+    <span class="pill gold">✦ Transformation Astrology</span>
+    <span class="pill">Telegram Community</span>
+    <span class="pill">Certificate of Completion</span>
+  </div>
+  <div class="hero-dates">April 20 – September 20, 2026 &nbsp;·&nbsp; Lectures Mon · Wed · Fri &nbsp;·&nbsp; Live Sessions: Sundays 9AM PST</div>
+</div>
+
+<!-- TRANSFORMATION ASTROLOGY -->
+<div style="background:var(--off);padding:68px 24px;border-bottom:2px solid var(--border);">
+<div class="wrap">
+  <div class="sec-label">The Heart of the Academy</div>
+  <h2 class="sec-title">What is <em>Transformation Astrology?</em></h2>
+  <div class="ta-box">
+    <div class="ta-eye">✦ Soleil's Signature Methodology — Taught in Module 1</div>
+    <div class="ta-title">Astrology that transforms — not just describes</div>
+    <div class="ta-body">
+      Most astrology tells you who you are. Transformation Astrology shows you who you can become.<br><br>
+      When astrology is used to get the best out of a chart — to truly unleash every potential — it stops being a description and becomes a map for evolution. Every aspect, every placement, whether tense, harmonious or asleep, carries within it a pathway for activation. This methodology is a living guide to that activation: as precise and as unique as the person who carries the chart.
+    </div>
+    <div class="ta-tags">
+      <span class="ta-tag">Every placement has an activation path</span>
+      <span class="ta-tag">Tense aspects become sources of power</span>
+      <span class="ta-tag">Asleep potential — awakened</span>
+      <span class="ta-tag">Not a description. A map for evolution.</span>
+      <span class="ta-tag">As unique as each natal chart</span>
+    </div>
+  </div>
+</div>
+</div>
+
+<!-- BEFORE / AFTER -->
+<div style="background:var(--white);padding:68px 24px;border-bottom:2px solid var(--border);">
+<div class="wrap">
+  <div class="sec-label">Your Journey</div>
+  <h2 class="sec-title">You arrive one way.<br><em>You leave another.</em></h2>
+  <div class="ba-grid">
+    <div class="ba-card before">
+      <div class="ba-label">Where you are now</div>
+      <div class="ba-item"><span class="ba-ic">○</span><span>Fascinated by astrology but not sure where to start</span></div>
+      <div class="ba-item"><span class="ba-ic">○</span><span>Reading sun sign content and feeling it doesn't quite fit</span></div>
+      <div class="ba-item"><span class="ba-ic">○</span><span>Overwhelmed by birth charts — too many symbols, no clear path</span></div>
+      <div class="ba-item"><span class="ba-ic">○</span><span>Watching videos and listening to podcasts but never reaching depth</span></div>
+      <div class="ba-item"><span class="ba-ic">○</span><span>Dreaming of reading charts professionally — but unsure how to begin</span></div>
+    </div>
+    <div class="ba-card after">
+      <div class="ba-label">Where you will be</div>
+      <div class="ba-item"><span class="ba-ic">✦</span><span>Reading natal charts with confidence, depth and your own voice</span></div>
+      <div class="ba-item"><span class="ba-ic">✦</span><span>Using Transformation Astrology to unlock potential — not just describe it</span></div>
+      <div class="ba-item"><span class="ba-ic">✦</span><span>Forecasting timing with transits and understanding the bigger picture</span></div>
+      <div class="ba-item"><span class="ba-ic">✦</span><span>Specialising in love, career, karma, kids, relocation — or all of it</span></div>
+      <div class="ba-item"><span class="ba-ic">✦</span><span>Building a real professional practice — clients, pricing, presence</span></div>
+      <div class="ba-item"><span class="ba-ic">✦</span><span>Holding a Certificate of Completion from a structured, complete program</span></div>
+    </div>
+  </div>
+</div>
+</div>
+
+<!-- WHAT'S INCLUDED -->
+<div style="background:var(--off);padding:68px 24px;border-bottom:2px solid var(--border);">
+<div class="wrap">
+  <div class="sec-label">Everything Included</div>
+  <h2 class="sec-title">Not a collection of webinars.<br><em>A complete education.</em></h2>
+  <div class="inc-grid">
+    <div class="inc"><div class="inc-ico">🎬</div><div class="inc-t">66 Pre-Recorded Lectures</div><div class="inc-d">Watch on your schedule. Rewatch forever. Every concept built step by step, in full depth.</div></div>
+    <div class="inc"><div class="inc-ico">🔴</div><div class="inc-t">Weekly Live Sessions</div><div class="inc-d">Sundays 9AM PST. 90-minute practice sessions every week. Read charts live, ask questions, get real feedback from Soleil.</div></div>
+    <div class="inc"><div class="inc-ico">🌟</div><div class="inc-t">Monthly Private 1:1 with Soleil</div><div class="inc-d">One dedicated private session per month — just you and Soleil. Perfect for shy students, those who missed a live session, or anyone wanting focused personal practice.</div></div>
+    <div class="inc"><div class="inc-ico">💬</div><div class="inc-t">Telegram Community</div><div class="inc-d">Private group for all students. Share charts, ask questions, connect with fellow astrologers in training.</div></div>
+    <div class="inc"><div class="inc-ico">✦</div><div class="inc-t">Transformation Astrology</div><div class="inc-d">Soleil's signature methodology — a complete guide to activating every placement and unleashing the full potential of any chart.</div></div>
+    <div class="inc"><div class="inc-ico">📜</div><div class="inc-t">Certificate of Completion</div><div class="inc-d">Formal recognition of your professional training on completing your chosen track.</div></div>
+    <div class="inc"><div class="inc-ico">🎁</div><div class="inc-t">4 Bonus Lectures</div><div class="inc-d">Lottery wins, money in partnership, synastry deep-dive, pregnancy &amp; fertility — extra recorded content, always accessible.</div></div>
+    <div class="inc"><div class="inc-ico">♾️</div><div class="inc-t">Lifetime Replay Access</div><div class="inc-d">Every live session is recorded. Miss one — catch up anytime. Come back to any lecture years from now.</div></div>
+  </div>
+</div>
+</div>
+
+<!-- MODULES -->
+<div style="background:var(--white);padding:68px 24px;border-bottom:2px solid var(--border);">
+<div class="wrap">
+  <div class="sec-label">Curriculum</div>
+  <h2 class="sec-title">11 modules. Zero gaps.<br><em>Zero to professional.</em></h2>
+  <div class="mod-grid">
+    <div class="mod" style="border-top:3px solid #0e1a40"><div class="mod-n">Module 1 · Apr 20 – Jun 8</div><div class="mod-name">Birth Chart Reader &amp; Transformation Astrology</div><div class="mod-d">22 lectures</div><span class="mod-tk t1">Track 1 &amp; 2</span></div>
+    <div class="mod" style="border-top:3px solid #145c38"><div class="mod-n">Module 2 · Jun 10 – Jun 19</div><div class="mod-name">Vocational Astrology</div><div class="mod-d">5 lectures</div><span class="mod-tk t1">Track 1 &amp; 2</span></div>
+    <div class="mod" style="border-top:3px solid #5a1a80"><div class="mod-n">Module 3 · Jun 22 – Jul 1</div><div class="mod-name">Karmic Astrology</div><div class="mod-d">5 lectures</div><span class="mod-tk t1">Track 1 &amp; 2</span></div>
+    <div class="mod" style="border-top:3px solid #a01e45"><div class="mod-n">Module 4 · Jul 3 – Jul 20</div><div class="mod-name">Love Astrology &amp; Synastry</div><div class="mod-d">8 lectures</div><span class="mod-tk t1">Track 1 &amp; 2</span></div>
+    <div class="mod" style="border-top:3px solid #0a4a80"><div class="mod-n">Module 5 · Jul 22 – Jul 24</div><div class="mod-name">Relocation &amp; Astrocartography</div><div class="mod-d">2 lectures</div><span class="mod-tk t1">Track 1 &amp; 2</span></div>
+    <div class="mod" style="border-top:3px solid #8a4000"><div class="mod-n">Module 6 · Jul 27 – Jul 31</div><div class="mod-name">Kids Astrology</div><div class="mod-d">3 lectures</div><span class="mod-tk t1">Track 1 &amp; 2</span></div>
+    <div class="mod" style="border-top:3px solid #0a4a25"><div class="mod-n">Module 7 · Aug 3 – Aug 21</div><div class="mod-name">Forecast &amp; Transit Astrology</div><div class="mod-d">9 lectures</div><span class="mod-tk t2">Track 2 only</span></div>
+    <div class="mod" style="border-top:3px solid #6a1a45"><div class="mod-n">Module 8 · Aug 24 – Aug 28</div><div class="mod-name">Solar Return</div><div class="mod-d">3 lectures</div><span class="mod-tk t2">Track 2 only</span></div>
+    <div class="mod" style="border-top:3px solid #7a6000"><div class="mod-n">Module 9 · Aug 31 – Sep 2</div><div class="mod-name">Electional Astrology</div><div class="mod-d">2 lectures</div><span class="mod-tk t2">Track 2 only</span></div>
+    <div class="mod" style="border-top:3px solid #0a3a5a"><div class="mod-n">Module 10 · Sep 4 – Sep 9</div><div class="mod-name">Horary Astrology</div><div class="mod-d">3 lectures</div><span class="mod-tk t2">Track 2 only</span></div>
+    <div class="mod" style="border-top:3px solid #8a2800"><div class="mod-n">Module 11 · Sep 11 – Sep 20</div><div class="mod-name">Astropreneur + Graduation 🎓</div><div class="mod-d">4 lectures</div><span class="mod-tk t2">Track 2 only</span></div>
+  </div>
+</div>
+</div>
+
+<!-- TRACKS -->
+<div style="background:var(--off);padding:68px 24px;border-bottom:2px solid var(--border);">
+<div class="wrap">
+  <div class="sec-label">Your Path</div>
+  <h2 class="sec-title">Two tracks.<br><em>One complete system.</em></h2>
+  <div class="tracks-grid">
+    <div class="trk">
+      <div class="trk-pill t1">Track 1</div>
+      <div class="trk-name">Birth Chart Reader &amp; Transformer</div>
+      <div class="trk-sub">Modules 1, 2, 3, 4, 5 &amp; 6</div>
+      <div class="trk-stats">
+        <div class="ts"><div class="ts-n">45</div><div class="ts-l">Lectures</div></div>
+        <div class="ts"><div class="ts-n">14</div><div class="ts-l">Live Sessions</div></div>
+        <div class="ts"><div class="ts-n">3</div><div class="ts-l">Private 1:1s</div></div>
+      </div>
+      <div class="trk-item"><span class="trk-dot">✦</span><span>Complete natal chart reading — foundations to mastery</span></div>
+      <div class="trk-item"><span class="trk-dot">✦</span><span>Transformation Astrology — the activation methodology</span></div>
+      <div class="trk-item"><span class="trk-dot">✦</span><span>Career, karma, love, synastry, relocation, kids</span></div>
+      <div class="trk-item"><span class="trk-dot">✦</span><span>Certificate: Birth Chart Reader &amp; Transformer</span></div>
+      <div class="trk-item" style="color:var(--navy3)"><span class="trk-dot" style="color:var(--navy3)">○</span><span>Modules 7–11 not included</span></div>
+      <div class="trk-date">📅 April 20 – July 31, 2026 · 3 months</div>
+    </div>
+    <div class="trk feat">
+      <div class="trk-pill t2">Track 2 · Full Academy</div>
+      <div class="trk-name">Professional Astrologer Complete Program</div>
+      <div class="trk-sub">All 11 Modules</div>
+      <div class="trk-stats">
+        <div class="ts"><div class="ts-n">66</div><div class="ts-l">Lectures</div></div>
+        <div class="ts"><div class="ts-n">22</div><div class="ts-l">Live Sessions</div></div>
+        <div class="ts"><div class="ts-n">5</div><div class="ts-l">Private 1:1s</div></div>
+      </div>
+      <div class="trk-item"><span class="trk-dot g">✦</span><span>Everything in Track 1</span></div>
+      <div class="trk-item"><span class="trk-dot g">✦</span><span>Forecast &amp; Transit Astrology — predict and prepare</span></div>
+      <div class="trk-item"><span class="trk-dot g">✦</span><span>Solar Return, Electional &amp; Horary Astrology</span></div>
+      <div class="trk-item"><span class="trk-dot g">✦</span><span>Astropreneur — build your brand, price your services, attract clients</span></div>
+      <div class="trk-item"><span class="trk-dot g">✦</span><span>Certificate: Professional Astrologer</span></div>
+      <div class="trk-date">📅 April 20 – September 20, 2026 · 5 months</div>
+    </div>
+  </div>
+</div>
+</div>
+
+<!-- CALENDAR -->
+<div class="cal-wrap">
+<div class="cal-inner">
+  <div class="sec-label">Full Schedule</div>
+  <h2 class="sec-title" style="margin-bottom:24px;">Every lecture, <em>every date.</em></h2>
+  <p style="font-size:14px;font-weight:500;color:var(--body);margin-bottom:24px;">Lectures: Mon · Wed · Fri &nbsp;|&nbsp; Live Group Sessions: Sundays 9AM PST &nbsp;|&nbsp; 🌟 Private 1:1 with Soleil: Last Saturday of each month</p>
+  <div class="cal-legend">
+    <div class="lg"><div class="ld" style="background:#0e1a40"></div>M1 Birth Chart</div>
+    <div class="lg"><div class="ld" style="background:#145c38"></div>M2 Vocational</div>
+    <div class="lg"><div class="ld" style="background:#5a1a80"></div>M3 Karmic</div>
+    <div class="lg"><div class="ld" style="background:#a01e45"></div>M4 Love</div>
+    <div class="lg"><div class="ld" style="background:#0a4a80"></div>M5 Relocation</div>
+    <div class="lg"><div class="ld" style="background:#8a4000"></div>M6 Kids</div>
+    <div class="lg"><div class="ld" style="background:#0a4a25"></div>M7 Forecast</div>
+    <div class="lg"><div class="ld" style="background:#6a1a45"></div>M8 Solar Return</div>
+    <div class="lg"><div class="ld" style="background:#7a6000"></div>M9 Electional</div>
+    <div class="lg"><div class="ld" style="background:#0a3a5a"></div>M10 Horary</div>
+    <div class="lg"><div class="ld" style="background:#8a2800"></div>M11 Astropreneur</div>
+    <div class="lg"><div class="ld" style="background:#a01e45;border-radius:50%"></div>Live · Sun 9AM PST</div>
+    <div class="lg"><div class="ld" style="background:#c8920a"></div>Private 1:1 with Soleil</div>
+  </div>
+
+  <!-- APRIL -->
+  <div class="month-sec">
+    <div class="month-hd"><div class="month-name">April</div><div class="month-sub">Enrollment Apr 13–19 · Lectures begin Apr 20</div><div class="month-line"></div></div>
+    <div class="cal">
+      <div class="dh">Mon</div><div class="dh">Tue</div><div class="dh">Wed</div><div class="dh">Thu</div><div class="dh">Fri</div><div class="dh">Sat</div><div class="dh">Sun</div>
+      <!-- Apr 1 = Wed, so Mon=empty, Tue=empty, Wed=1 -->
+      <div class="dc empty"></div><div class="dc empty"></div>
+      <div class="dc"><div class="dn">1</div></div><div class="dc"><div class="dn">2</div></div><div class="dc"><div class="dn">3</div></div><div class="dc"><div class="dn">4</div></div><div class="dc"><div class="dn">5</div></div>
+      <div class="dc"><div class="dn">6</div><div class="ev ev-enroll">Waitlist opens</div></div>
+      <div class="dc"><div class="dn">7</div><div class="ev ev-enroll">Enrollment open</div></div>
+      <div class="dc"><div class="dn">8</div></div><div class="dc"><div class="dn">9</div></div><div class="dc"><div class="dn">10</div></div><div class="dc"><div class="dn">11</div></div><div class="dc"><div class="dn">12</div></div>
+      <div class="dc eweek"><div class="dn">13</div><div class="ev ev-launch">🌟 Launch Day</div></div>
+      <div class="dc eweek"><div class="dn">14</div></div><div class="dc eweek"><div class="dn">15</div></div>
+      <div class="dc eweek"><div class="dn">16</div></div><div class="dc eweek"><div class="dn">17</div></div><div class="dc eweek"><div class="dn">18</div></div><div class="dc eweek"><div class="dn">19</div></div>
+      <div class="dc"><div class="dn">20</div><div class="ev m1"><span class="ev-n">1.1</span>Elements of Birth Chart</div></div>
+      <div class="dc"><div class="dn">21</div></div>
+      <div class="dc"><div class="dn">22</div><div class="ev m1"><span class="ev-n">1.2</span>The 10 Planets</div></div>
+      <div class="dc"><div class="dn">23</div></div>
+      <div class="dc"><div class="dn">24</div><div class="ev m1"><span class="ev-n">1.3</span>The SUN: Signs &amp; Houses</div></div>
+      <div class="dc"><div class="dn">25</div><div class="ev ev-1on1">🌟 Private 1:1 with Soleil</div></div>
+      <div class="dc"><div class="dn">26</div><div class="ev ev-live">🔴 Live · 9AM PST</div></div>
+      <div class="dc"><div class="dn">27</div><div class="ev m1"><span class="ev-n">1.4</span>Planetary Speed &amp; Retrograde</div></div>
+      <div class="dc"><div class="dn">28</div></div>
+      <div class="dc"><div class="dn">29</div><div class="ev m1"><span class="ev-n">1.5</span>Chart Patterns &amp; Hemispheres</div></div>
+      <div class="dc"><div class="dn">30</div></div>
+      <div class="dc empty"></div><div class="dc empty"></div><div class="dc empty"></div>
+    </div>
+  </div>
+
+  <!-- MAY -->
+  <div class="month-sec">
+    <div class="month-hd"><div class="month-name">May</div><div class="month-sub">Module 1 · Signs · Aspects · Houses · Ascendant</div><div class="month-line"></div></div>
+    <div class="cal">
+      <div class="dh">Mon</div><div class="dh">Tue</div><div class="dh">Wed</div><div class="dh">Thu</div><div class="dh">Fri</div><div class="dh">Sat</div><div class="dh">Sun</div>
+      <!-- May 1 = Fri -->
+      <div class="dc empty"></div><div class="dc empty"></div><div class="dc empty"></div><div class="dc empty"></div>
+      <div class="dc"><div class="dn">1</div><div class="ev m1"><span class="ev-n">1.6</span>Elements &amp; Modalities</div></div>
+      <div class="dc"><div class="dn">2</div></div>
+      <div class="dc"><div class="dn">3</div><div class="ev ev-live">🔴 Live · 9AM PST</div></div>
+      <div class="dc"><div class="dn">4</div><div class="ev m1"><span class="ev-n">1.7.1</span>Signs: Fire &amp; Earth</div></div>
+      <div class="dc"><div class="dn">5</div></div>
+      <div class="dc"><div class="dn">6</div><div class="ev m1"><span class="ev-n">1.7.2</span>Signs: Air &amp; Water</div></div>
+      <div class="dc"><div class="dn">7</div></div>
+      <div class="dc"><div class="dn">8</div><div class="ev m1"><span class="ev-n">1.8</span>Essential Dignity</div></div>
+      <div class="dc"><div class="dn">9</div></div>
+      <div class="dc"><div class="dn">10</div><div class="ev ev-live">🔴 Live · 9AM PST</div></div>
+      <div class="dc"><div class="dn">11</div><div class="ev m1"><span class="ev-n">1.9</span>Aspects: Conj, Trine, Square</div></div>
+      <div class="dc"><div class="dn">12</div></div>
+      <div class="dc"><div class="dn">13</div><div class="ev m1"><span class="ev-n">1.10</span>Aspect Configs: T-Sq, Grand Trine</div></div>
+      <div class="dc"><div class="dn">14</div></div>
+      <div class="dc"><div class="dn">15</div><div class="ev m1"><span class="ev-n">1.12</span>12 Houses: Types &amp; Rulers</div></div>
+      <div class="dc"><div class="dn">16</div></div>
+      <div class="dc"><div class="dn">17</div><div class="ev ev-live">🔴 Live · 9AM PST</div></div>
+      <div class="dc"><div class="dn">18</div><div class="ev m1"><span class="ev-n">1.13</span>Ascendant &amp; Relocation Chart</div></div>
+      <div class="dc"><div class="dn">19</div></div>
+      <div class="dc"><div class="dn">20</div><div class="ev m1"><span class="ev-n">1.14a</span>ASC in 12 Signs</div></div>
+      <div class="dc"><div class="dn">21</div></div>
+      <div class="dc"><div class="dn">22</div><div class="ev m1"><span class="ev-n">1.14b</span>3rd &amp; 9th Houses</div></div>
+      <div class="dc"><div class="dn">23</div></div>
+      <div class="dc"><div class="dn">24</div><div class="ev ev-live">🔴 Live · 9AM PST</div></div>
+      <div class="dc"><div class="dn">25</div><div class="ev m1"><span class="ev-n">1.14c</span>4th House &amp; Retrograde</div></div>
+      <div class="dc"><div class="dn">26</div></div>
+      <div class="dc"><div class="dn">27</div><div class="ev m1"><span class="ev-n">1.14d</span>5th House &amp; Retrograde</div></div>
+      <div class="dc"><div class="dn">28</div></div>
+      <div class="dc"><div class="dn">29</div><div class="ev m1"><span class="ev-n">1.14e</span>6th House: Health</div></div>
+      <div class="dc"><div class="dn">30</div><div class="ev ev-1on1">🌟 Private 1:1 with Soleil</div></div>
+      <div class="dc"><div class="dn">31</div><div class="ev ev-live">🔴 Live · 9AM PST</div></div>
+    </div>
+  </div>
+
+  <!-- JUNE -->
+  <div class="month-sec">
+    <div class="month-hd"><div class="month-name">June</div><div class="month-sub">Module 1 finale ✦ · Module 2: Vocational · Module 3: Karmic</div><div class="month-line"></div></div>
+    <div class="cal">
+      <div class="dh">Mon</div><div class="dh">Tue</div><div class="dh">Wed</div><div class="dh">Thu</div><div class="dh">Fri</div><div class="dh">Sat</div><div class="dh">Sun</div>
+      <!-- Jun 1 = Mon -->
+      <div class="dc"><div class="dn">1</div><div class="ev m1"><span class="ev-n">1.14f</span>8th House: Crisis</div></div>
+      <div class="dc"><div class="dn">2</div></div>
+      <div class="dc"><div class="dn">3</div><div class="ev m1"><span class="ev-n">1.14g</span>11th House: Social</div></div>
+      <div class="dc"><div class="dn">4</div></div>
+      <div class="dc"><div class="dn">5</div><div class="ev m1"><span class="ev-n">1.14h</span>12th House: Hidden</div></div>
+      <div class="dc"><div class="dn">6</div></div>
+      <div class="dc"><div class="dn">7</div><div class="ev ev-live">🔴 Live · 9AM PST</div></div>
+      <div class="dc"><div class="dn">8</div><div class="ev m1"><span class="ev-n">1.15</span>✦ Transformation Astrology</div></div>
+      <div class="dc"><div class="dn">9</div></div>
+      <div class="dc"><div class="dn">10</div><div class="ev m2"><span class="ev-n">2.1</span>2nd House: Your Money</div></div>
+      <div class="dc"><div class="dn">11</div></div>
+      <div class="dc"><div class="dn">12</div><div class="ev m2"><span class="ev-n">2.2</span>6th House: Workplace</div></div>
+      <div class="dc"><div class="dn">13</div></div>
+      <div class="dc"><div class="dn">14</div><div class="ev ev-live">🔴 Live · 9AM PST</div></div>
+      <div class="dc"><div class="dn">15</div><div class="ev m2"><span class="ev-n">2.3</span>10th House: Career</div></div>
+      <div class="dc"><div class="dn">16</div></div>
+      <div class="dc"><div class="dn">17</div><div class="ev m2"><span class="ev-n">2.4</span>Career Chart Analysis</div></div>
+      <div class="dc"><div class="dn">18</div></div>
+      <div class="dc"><div class="dn">19</div><div class="ev m2"><span class="ev-n">2.5</span>Profession Formulas</div></div>
+      <div class="dc"><div class="dn">20</div></div>
+      <div class="dc"><div class="dn">21</div><div class="ev ev-live">🔴 Live · 9AM PST</div></div>
+      <div class="dc"><div class="dn">22</div><div class="ev m3"><span class="ev-n">3.1</span>Karma in Your Chart</div></div>
+      <div class="dc"><div class="dn">23</div></div>
+      <div class="dc"><div class="dn">24</div><div class="ev m3"><span class="ev-n">3.2</span>Past Life Origins</div></div>
+      <div class="dc"><div class="dn">25</div></div>
+      <div class="dc"><div class="dn">26</div><div class="ev m3"><span class="ev-n">3.3</span>Paths to Success</div></div>
+      <div class="dc"><div class="dn">27</div><div class="ev ev-1on1">🌟 Private 1:1 with Soleil</div></div>
+      <div class="dc"><div class="dn">28</div><div class="ev ev-live">🔴 Live · 9AM PST</div></div>
+      <div class="dc"><div class="dn">29</div><div class="ev m3"><span class="ev-n">3.4</span>Karmic Nodes &amp; Career</div></div>
+      <div class="dc"><div class="dn">30</div></div>
+      <div class="dc empty"></div><div class="dc empty"></div><div class="dc empty"></div><div class="dc empty"></div><div class="dc empty"></div>
+    </div>
+  </div>
+
+  <!-- JULY -->
+  <div class="month-sec">
+    <div class="month-hd"><div class="month-name">July</div><div class="month-sub">Module 3 finale · M4: Love · M5: Relocation · M6: Kids · Track 1 ends Jul 31 ✦</div><div class="month-line"></div></div>
+    <div class="cal">
+      <div class="dh">Mon</div><div class="dh">Tue</div><div class="dh">Wed</div><div class="dh">Thu</div><div class="dh">Fri</div><div class="dh">Sat</div><div class="dh">Sun</div>
+      <!-- Jul 1 = Wed -->
+      <div class="dc empty"></div><div class="dc empty"></div>
+      <div class="dc"><div class="dn">1</div><div class="ev m3"><span class="ev-n">3.5</span>Lilith / Black Moon</div></div>
+      <div class="dc"><div class="dn">2</div></div>
+      <div class="dc"><div class="dn">3</div><div class="ev m4"><span class="ev-n">4.1</span>Love in the Natal Chart</div></div>
+      <div class="dc"><div class="dn">4</div></div>
+      <div class="dc"><div class="dn">5</div><div class="ev ev-live">🔴 Live · 9AM PST</div></div>
+      <div class="dc"><div class="dn">6</div><div class="ev m4"><span class="ev-n">4.2</span>Husband &amp; Wife in Chart</div></div>
+      <div class="dc"><div class="dn">7</div></div>
+      <div class="dc"><div class="dn">8</div><div class="ev m4"><span class="ev-n">4.3</span>Building a Good Marriage</div></div>
+      <div class="dc"><div class="dn">9</div></div>
+      <div class="dc"><div class="dn">10</div><div class="ev m4"><span class="ev-n">4.4</span>Stability, Divorce &amp; Multiple Marriages</div></div>
+      <div class="dc"><div class="dn">11</div></div>
+      <div class="dc"><div class="dn">12</div><div class="ev ev-live">🔴 Live · 9AM PST</div></div>
+      <div class="dc"><div class="dn">13</div><div class="ev m4"><span class="ev-n">4.5</span>Early &amp; Late Marriage</div></div>
+      <div class="dc"><div class="dn">14</div></div>
+      <div class="dc"><div class="dn">15</div><div class="ev m4"><span class="ev-n">4.6</span>Sex &amp; Preferences</div></div>
+      <div class="dc"><div class="dn">16</div></div>
+      <div class="dc"><div class="dn">17</div><div class="ev m4"><span class="ev-n">4.8a</span>Synastry: Compatibility</div></div>
+      <div class="dc"><div class="dn">18</div></div>
+      <div class="dc"><div class="dn">19</div><div class="ev ev-live">🔴 Live · 9AM PST</div></div>
+      <div class="dc"><div class="dn">20</div><div class="ev m4"><span class="ev-n">4.9</span>Karmic Relationships</div></div>
+      <div class="dc"><div class="dn">21</div></div>
+      <div class="dc"><div class="dn">22</div><div class="ev m5"><span class="ev-n">5.1</span>Astrocartography</div></div>
+      <div class="dc"><div class="dn">23</div></div>
+      <div class="dc"><div class="dn">24</div><div class="ev m5"><span class="ev-n">5.2</span>Local Space</div></div>
+      <div class="dc"><div class="dn">25</div><div class="ev ev-1on1">🌟 Private 1:1 with Soleil</div></div>
+      <div class="dc"><div class="dn">26</div><div class="ev ev-live">🔴 Live · 9AM PST</div></div>
+      <div class="dc"><div class="dn">27</div><div class="ev m6"><span class="ev-n">6.1</span>Children's Charts</div></div>
+      <div class="dc"><div class="dn">28</div></div>
+      <div class="dc"><div class="dn">29</div><div class="ev m6"><span class="ev-n">6.2</span>Education &amp; Learning Style</div></div>
+      <div class="dc"><div class="dn">30</div></div>
+      <div class="dc"><div class="dn">31</div><div class="ev m6"><span class="ev-n">6.3</span>Hobbies &amp; Best Sport</div></div>
+      <div class="dc empty"></div><div class="dc empty"></div>
+    </div>
+  </div>
+
+  <!-- AUGUST -->
+  <div class="month-sec">
+    <div class="month-hd"><div class="month-name">August</div><div class="month-sub">M7: Forecast/Transits · M8: Solar Return · Track 2 continues</div><div class="month-line"></div></div>
+    <div class="cal">
+      <div class="dh">Mon</div><div class="dh">Tue</div><div class="dh">Wed</div><div class="dh">Thu</div><div class="dh">Fri</div><div class="dh">Sat</div><div class="dh">Sun</div>
+      <!-- Aug 1 = Sat -->
+      <div class="dc empty"></div><div class="dc empty"></div><div class="dc empty"></div><div class="dc empty"></div><div class="dc empty"></div>
+      <div class="dc"><div class="dn">1</div></div>
+      <div class="dc"><div class="dn">2</div><div class="ev ev-live">🔴 Live · 9AM PST</div></div>
+      <div class="dc"><div class="dn">3</div><div class="ev m7"><span class="ev-n">7.1</span>Transits in Theory</div></div>
+      <div class="dc"><div class="dn">4</div></div>
+      <div class="dc"><div class="dn">5</div><div class="ev m7"><span class="ev-n">7.2</span>Forecast Reading Prep</div></div>
+      <div class="dc"><div class="dn">6</div></div>
+      <div class="dc"><div class="dn">7</div><div class="ev m7"><span class="ev-n">7.3</span>Cast a Yearly Forecast</div></div>
+      <div class="dc"><div class="dn">8</div></div>
+      <div class="dc"><div class="dn">9</div><div class="ev ev-live">🔴 Live · 9AM PST</div></div>
+      <div class="dc"><div class="dn">10</div><div class="ev m7"><span class="ev-n">7.31</span>Yearly Forecast: 12 Signs</div></div>
+      <div class="dc"><div class="dn">11</div></div>
+      <div class="dc"><div class="dn">12</div><div class="ev m7"><span class="ev-n">7.32</span>Monthly Forecasts: 12 Signs</div></div>
+      <div class="dc"><div class="dn">13</div></div>
+      <div class="dc"><div class="dn">14</div><div class="ev m7"><span class="ev-n">7.4</span>Outer Planets in Transit</div></div>
+      <div class="dc"><div class="dn">15</div></div>
+      <div class="dc"><div class="dn">16</div><div class="ev ev-live">🔴 Live · 9AM PST</div></div>
+      <div class="dc"><div class="dn">17</div><div class="ev m7"><span class="ev-n">7.5</span>Personal Planets in Transit</div></div>
+      <div class="dc"><div class="dn">18</div></div>
+      <div class="dc"><div class="dn">19</div><div class="ev m7"><span class="ev-n">7.6</span>Transits Through the Houses</div></div>
+      <div class="dc"><div class="dn">20</div></div>
+      <div class="dc"><div class="dn">21</div><div class="ev m7"><span class="ev-n">7.7</span>Transit Timing &amp; Orbs</div></div>
+      <div class="dc"><div class="dn">22</div></div>
+      <div class="dc"><div class="dn">23</div><div class="ev ev-live">🔴 Live · 9AM PST</div></div>
+      <div class="dc"><div class="dn">24</div><div class="ev m8"><span class="ev-n">8.1</span>Solar Return: Theory</div></div>
+      <div class="dc"><div class="dn">25</div></div>
+      <div class="dc"><div class="dn">26</div><div class="ev m8"><span class="ev-n">8.2</span>Solar Return: Key Placements</div></div>
+      <div class="dc"><div class="dn">27</div></div>
+      <div class="dc"><div class="dn">28</div><div class="ev m8"><span class="ev-n">8.3</span>Solar Return: Full Reading</div></div>
+      <div class="dc"><div class="dn">29</div><div class="ev ev-1on1">🌟 Private 1:1 with Soleil</div></div>
+      <div class="dc"><div class="dn">30</div><div class="ev ev-live">🔴 Live · 9AM PST</div></div>
+      <div class="dc"><div class="dn">31</div><div class="ev m9"><span class="ev-n">9.1</span>Electional Astrology</div></div>
+      <div class="dc empty"></div><div class="dc empty"></div><div class="dc empty"></div><div class="dc empty"></div><div class="dc empty"></div><div class="dc empty"></div>
+    </div>
+  </div>
+
+  <!-- SEPTEMBER -->
+  <div class="month-sec">
+    <div class="month-hd"><div class="month-name">September</div><div class="month-sub">M9 · M10: Horary · M11: Astropreneur · 🎓 Graduation Sep 20</div><div class="month-line"></div></div>
+    <div class="cal">
+      <div class="dh">Mon</div><div class="dh">Tue</div><div class="dh">Wed</div><div class="dh">Thu</div><div class="dh">Fri</div><div class="dh">Sat</div><div class="dh">Sun</div>
+      <!-- Sep 1 = Tue -->
+      <div class="dc empty"></div>
+      <div class="dc"><div class="dn">1</div></div>
+      <div class="dc"><div class="dn">2</div><div class="ev m9"><span class="ev-n">9.2</span>Electional Practice</div></div>
+      <div class="dc"><div class="dn">3</div></div>
+      <div class="dc"><div class="dn">4</div><div class="ev m10"><span class="ev-n">10.1</span>Horary: Theory</div></div>
+      <div class="dc"><div class="dn">5</div></div>
+      <div class="dc"><div class="dn">6</div><div class="ev ev-live">🔴 Live · 9AM PST</div></div>
+      <div class="dc"><div class="dn">7</div><div class="ev m10"><span class="ev-n">10.2</span>Horary: Step-by-Step</div></div>
+      <div class="dc"><div class="dn">8</div></div>
+      <div class="dc"><div class="dn">9</div><div class="ev m10"><span class="ev-n">10.3</span>Horary: Real Charts</div></div>
+      <div class="dc"><div class="dn">10</div></div>
+      <div class="dc"><div class="dn">11</div><div class="ev m11"><span class="ev-n">11.1</span>Brand &amp; Online Presence</div></div>
+      <div class="dc"><div class="dn">12</div></div>
+      <div class="dc"><div class="dn">13</div><div class="ev ev-live">🔴 Live · 9AM PST</div></div>
+      <div class="dc"><div class="dn">14</div><div class="ev m11"><span class="ev-n">11.2</span>Pricing Your Services</div></div>
+      <div class="dc"><div class="dn">15</div></div>
+      <div class="dc"><div class="dn">16</div><div class="ev m11"><span class="ev-n">11.3</span>Client Consultations</div></div>
+      <div class="dc"><div class="dn">17</div></div>
+      <div class="dc"><div class="dn">18</div><div class="ev m11"><span class="ev-n">11.4</span>🎓 Graduation Day</div></div>
+      <div class="dc"><div class="dn">19</div></div>
+      <div class="dc"><div class="dn">20</div><div class="ev ev-end">✦ Academy Ends · Cohort 1</div></div>
+      <div class="dc"><div class="dn">21</div><div class="ev m11"><span class="ev-n"></span>Track 2 Final Live</div></div>
+      <div class="dc"><div class="dn">22</div></div>
+      <div class="dc"><div class="dn">23</div></div>
+      <div class="dc"><div class="dn">24</div></div>
+      <div class="dc"><div class="dn">25</div></div>
+      <div class="dc"><div class="dn">26</div></div>
+      <div class="dc"><div class="dn">27</div><div class="ev ev-1on1">🌟 Private 1:1 with Soleil</div></div>
+      <div class="dc"><div class="dn">28</div><div class="ev ev-live">🔴 Live · 9AM PST</div></div>
+      <div class="dc"><div class="dn">29</div></div>
+      <div class="dc"><div class="dn">30</div></div>
+      <div class="dc empty"></div><div class="dc empty"></div><div class="dc empty"></div><div class="dc empty"></div><div class="dc empty"></div>
+    </div>
+  </div>
+
+</div>
+</div>
+
+<!-- PRICING -->
+<div class="pricing-bg">
+<div class="pricing-inner">
+  <div class="pricing-hd">
+    <div class="sec-label" style="text-align:center">Enrollment · Cohort 1 · April 2026</div>
+    <h2 class="sec-title" style="text-align:center;max-width:500px;margin:0 auto 16px;">Choose your <em>path</em></h2>
+    <p style="font-size:17px;font-weight:400;color:var(--body);text-align:center;max-width:560px;margin:0 auto;">
+      You pay for the lectures — $33 each, the market rate for a single astrology class. The live sessions, the private 1:1s, the community — all included as our gift to you.
+    </p>
+  </div>
+  <div class="pricing-grid">
+
+    <!-- TRACK 1 -->
+    <div class="pc">
+      <div class="pc-top">
+        <div class="pc-pill t1">Track 1</div>
+        <div class="pc-name">Birth Chart Reader &amp; Transformer</div>
+        <div class="pc-sub">Modules 1, 2, 3, 4, 5 &amp; 6</div>
+        <div class="pc-mods">April 20 – July 31, 2026 &nbsp;·&nbsp; 3 months</div>
+        <div class="pc-stats">
+          <div class="pcs"><div class="pcs-n">45</div><div class="pcs-l">Lectures</div></div>
+          <div class="pcs"><div class="pcs-n">14</div><div class="pcs-l">Live Sessions</div></div>
+          <div class="pcs"><div class="pcs-n">3</div><div class="pcs-l">Private 1:1s</div></div>
+        </div>
+      </div>
+      <div class="pc-body">
+        <div class="tier-tabs">
+          <div class="ttab gld on" onclick="setT('t1','f',this)">Founding</div>
+          <div class="ttab" onclick="setT('t1','e',this)">Early Bird</div>
+          <div class="ttab" onclick="setT('t1','s',this)">Standard</div>
+        </div>
+        <div class="pd" id="t1p">
+          <div class="pd-row"><span class="pd-amt">$1,010</span><span class="pd-lbl">full pay</span></div>
+          <div class="pd-plan">or 3 × $337/mo — one payment per month of study</div>
+          <div class="pd-note">Founding price — closes April 6. Save $178 vs standard.</div>
+        </div>
+        <a href="#" class="pc-cta pri">Join Track 1 →</a>
+        <div class="pc-note">One installment per month of learning — no interest</div>
+        <div class="pc-feats">
+          <div class="pf"><span class="pf-dot">✦</span><span>45 pre-recorded lectures — watch and rewatch forever</span></div>
+          <div class="pf"><span class="pf-dot">✦</span><span>14 weekly live sessions — Sundays 9AM PST</span></div>
+          <div class="pf"><span class="pf-dot">✦</span><span>3 monthly private 1:1 sessions with Soleil</span></div>
+          <div class="pf"><span class="pf-dot">✦</span><span>Telegram student community</span></div>
+          <div class="pf"><span class="pf-dot">✦</span><span>4 bonus lectures</span></div>
+          <div class="pf"><span class="pf-dot">✦</span><span>Certificate: Birth Chart Reader &amp; Transformer</span></div>
+          <div class="pf"><span class="pf-dot">✦</span><span>Transformation Astrology methodology</span></div>
+          <div class="pf" style="color:var(--navy3)"><span class="pf-dot" style="color:var(--navy3)">○</span><span>Modules 7–11 not included — upgrade to Track 2</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- TRACK 2 -->
+    <div class="pc feat">
+      <div class="pc-top">
+        <div class="pc-pill t2">Track 2 · Full Academy</div>
+        <div class="pc-name">Professional Astrologer Complete Program</div>
+        <div class="pc-sub">All 11 Modules</div>
+        <div class="pc-mods">April 20 – September 20, 2026 &nbsp;·&nbsp; 5 months</div>
+        <div class="pc-stats">
+          <div class="pcs"><div class="pcs-n">66</div><div class="pcs-l">Lectures</div></div>
+          <div class="pcs"><div class="pcs-n">22</div><div class="pcs-l">Live Sessions</div></div>
+          <div class="pcs"><div class="pcs-n">5</div><div class="pcs-l">Private 1:1s</div></div>
+        </div>
+      </div>
+      <div class="pc-body">
+        <div class="tier-tabs">
+          <div class="ttab gld on" onclick="setT('t2','f',this)">Founding</div>
+          <div class="ttab" onclick="setT('t2','e',this)">Early Bird</div>
+          <div class="ttab" onclick="setT('t2','s',this)">Standard</div>
+        </div>
+        <div class="pd" id="t2p">
+          <div class="pd-row"><span class="pd-amt">$1,490</span><span class="pd-lbl">full pay</span></div>
+          <div class="pd-plan">or 5 × $298/mo — one payment per month of study</div>
+          <div class="pd-note">Founding price — closes April 6. Save $263 vs standard.</div>
+        </div>
+        <a href="#" class="pc-cta pk">Join Full Academy →</a>
+        <div class="pc-note">One installment per month of learning — no interest</div>
+        <div class="pc-feats">
+          <div class="pf"><span class="pf-dot g">✦</span><span>66 pre-recorded lectures — watch and rewatch forever</span></div>
+          <div class="pf"><span class="pf-dot g">✦</span><span>22 weekly live sessions — Sundays 9AM PST</span></div>
+          <div class="pf"><span class="pf-dot g">✦</span><span>5 monthly private 1:1 sessions with Soleil</span></div>
+          <div class="pf"><span class="pf-dot g">✦</span><span>Telegram student community</span></div>
+          <div class="pf"><span class="pf-dot g">✦</span><span>4 bonus lectures</span></div>
+          <div class="pf"><span class="pf-dot g">✦</span><span>Certificate: Professional Astrologer</span></div>
+          <div class="pf"><span class="pf-dot g">✦</span><span>Transformation Astrology · Forecast · Solar Return</span></div>
+          <div class="pf"><span class="pf-dot g">✦</span><span>Electional · Horary · Astropreneur — build your practice</span></div>
+          <div class="pf"><span class="pf-dot g">✦</span><span>Every specialty in one complete, structured program</span></div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="compare-note">
+    <p>Individual astrology webinars sell for $19–$33 each. At market rate, 66 lectures alone would cost <strong>$2,178</strong>. The Full Academy at standard price is <strong>$1,753</strong> — and the 22 live sessions and 5 private 1:1s come included.</p>
+  </div>
+
+  <div class="cohort2-box">
+    <div class="c2-label">⭑ Cohort 2 — Coming Soon</div>
+    <div class="c2-text">Next cohort begins <strong>August 24, 2026</strong> and runs through <strong>January 22, 2027</strong>. Cohort 2 pricing will be higher. Enrolling in Cohort 1 is the only way to lock in these founding rates.</div>
+  </div>
+
+</div>
+</div>
+
+<!-- FAQ -->
+<div style="background:var(--off);padding:68px 24px;border-top:2px solid var(--border);">
+<div class="wrap">
+  <div class="sec-label">Questions</div>
+  <h2 class="sec-title">Things people <em>want to know</em></h2>
+  <div class="faq-list">
+    <div class="faq-item"><div class="faq-q">What is the difference between Track 1 and Track 2?</div><div class="faq-a">Track 1 covers Modules 1–6 and runs April 20 – July 31. You graduate as a certified Birth Chart Reader and Transformer — fully equipped to read natal charts professionally across six specialty areas. Track 2 is the complete 11-module program through September 20, adding Forecast and Transit Astrology, Solar Return, Electional, Horary, and the Astropreneur business module. Both tracks include the same live access and private 1:1 time with Soleil.</div></div>
+    <div class="faq-item"><div class="faq-q">How does the installment plan work?</div><div class="faq-a">One payment per month of study — straightforward and fair. Track 1 is 3 months, so 3 payments. Track 2 is 5 months, so 5 payments. No interest, no hidden charges. Each payment aligns with the month you are actively learning. You are never paying ahead for content you have not started yet.</div></div>
+    <div class="faq-item"><div class="faq-q">What are the monthly private 1:1 sessions?</div><div class="faq-a">Once a month, on the last Saturday, you have a dedicated private session with Soleil — just the two of you. These are scheduled at the end of each month so you can bring charts and questions that have built up during that month's modules. They are perfect for students who are shy in group settings, anyone who missed a live session, or anyone wanting focused personal attention on their progress.</div></div>
+    <div class="faq-item"><div class="faq-q">When are the live group sessions?</div><div class="faq-a">Every Sunday at 9AM PST. Sessions are 90 minutes long. Every session is recorded and shared with all enrolled students, so if you cannot attend live you can catch up at any time. You are also welcome to submit questions in advance.</div></div>
+    <div class="faq-item"><div class="faq-q">Do I need any prior knowledge?</div><div class="faq-a">None at all. Module 1 starts from the very beginning — how to cast a chart, what the planets mean, how the houses work, how aspects function. Complete beginners are fully supported. Students with some background will move quickly and find themselves in new depth within the first few weeks.</div></div>
+    <div class="faq-item"><div class="faq-q">Can I upgrade from Track 1 to Track 2 after I enroll?</div><div class="faq-a">Please reach out to Soleil directly to discuss upgrade options. We will always try to honour the spirit of your original enrollment.</div></div>
+    <div class="faq-item"><div class="faq-q">When is Cohort 2 and will it cost more?</div><div class="faq-a">Cohort 2 begins August 24, 2026 and runs through January 22, 2027. Yes — pricing for Cohort 2 will be higher than the current rates. Enrolling in Cohort 1 is the only way to secure the founding price.</div></div>
+  </div>
+</div>
+</div>
+
+<!-- FOOTER -->
+<div class="footer">
+  <div class="footer-stars">✦ ✦ ✦</div>
+  <div class="footer-name">Soleil Rising ☀️</div>
+  <p style="margin-top:6px;font-size:14px;">Astrologer on Demand Academy · Cohort 1 · April 20 – September 20, 2026</p>
+  <p style="margin-top:10px;font-size:13px;">Questions? Reply to any email or find us in the Telegram community.</p>
+</div>
+
+<script>
+const P={
+  t1:{
+    f:{a:'$1,010',p:'3 × $337/mo',n:'Founding price — closes April 6. Save $178 vs standard.'},
+    e:{a:'$1,070',p:'3 × $357/mo',n:'Early Bird — first 10 seats only.'},
+    s:{a:'$1,188',p:'3 × $396/mo',n:'Standard price — enrollment closes April 13.'}
+  },
+  t2:{
+    f:{a:'$1,490',p:'5 × $298/mo',n:'Founding price — closes April 6. Save $263 vs standard.'},
+    e:{a:'$1,580',p:'5 × $316/mo',n:'Early Bird — first 10 seats only.'},
+    s:{a:'$1,753',p:'5 × $351/mo',n:'Standard price — enrollment closes April 13.'}
+  }
+};
+function setT(track,tier,el){
+  el.parentElement.querySelectorAll('.ttab').forEach(t=>t.classList.remove('on'));
+  el.classList.add('on');
+  const d=P[track][tier],b=document.getElementById(track+'p');
+  b.querySelector('.pd-amt').textContent=d.a;
+  b.querySelector('.pd-plan').textContent='or '+d.p+' — one payment per month of study';
+  b.querySelector('.pd-note').textContent=d.n;
+}
+</script>
+</body>
+</html>
